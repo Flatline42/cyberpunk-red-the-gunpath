@@ -1,0 +1,73 @@
+# Release workflow for cyberpunk-red-the-gunpath (no-build Foundry module).
+#
+# Trigger: push a tag like v2.0.0 (use ./tools/release.sh to do it safely).
+# Tags containing a hyphen (v2.0.0-beta.1) are published as pre-releases.
+#
+# If you add a new runtime folder (scripts/, styles/, lang/, templates/ ...),
+# add it to INCLUDE below, otherwise it will NOT be in the release zip.
+
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+env:
+  MODULE_ID: cyberpunk-red-the-gunpath
+  INCLUDE: module.json icons/ art/ packs/
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check tag matches module.json
+        run: |
+          tag_version="${GITHUB_REF_NAME#v}"
+          json_version="$(jq -r .version module.json)"
+          json_id="$(jq -r .id module.json)"
+          if [ "$tag_version" != "$json_version" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match module.json version $json_version"; exit 1
+          fi
+          if [ "$json_id" != "$MODULE_ID" ]; then
+            echo "::error::module.json id '$json_id' != $MODULE_ID"; exit 1
+          fi
+
+      - name: Check files referenced by module.json exist
+        run: |
+          missing=0
+          for p in $(jq -r '.packs[].path, (.packs[].banner // empty | sub("^modules/[^/]+/"; ""))' module.json); do
+            [ -e "$p" ] || { echo "::error::module.json references missing path: $p"; missing=1; }
+          done
+          for d in $INCLUDE; do
+            [ -e "$d" ] || { echo "::error::INCLUDE entry missing: $d"; missing=1; }
+          done
+          exit $missing
+
+      - name: Point module.json download at this tag
+        run: |
+          repo_url="https://github.com/${GITHUB_REPOSITORY}"
+          jq --arg dl "$repo_url/releases/download/${GITHUB_REF_NAME}/${MODULE_ID}.zip" \
+             --arg mf "$repo_url/releases/latest/download/module.json" \
+             '.download = $dl | .manifest = $mf' module.json > module.json.tmp
+          mv module.json.tmp module.json
+
+      - name: Create zip
+        run: |
+          zip -r "./${MODULE_ID}.zip" $INCLUDE
+          unzip -l "./${MODULE_ID}.zip"
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ env.MODULE_ID }}.zip
+            module.json
+          generate_release_notes: true
+          prerelease: ${{ contains(github.ref_name, '-') }}
