@@ -1,7 +1,7 @@
 {
   "id": "cyberpunk-red-the-gunpath",
   "title": "CPR: Gunpath- The Weapon Generator",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "compatibility": {
     "minimum": "13",
     "verified": "13",
@@ -34,7 +34,7 @@
         "gunpath-items"
       ],
       "folders": []
-    }    
+    }
   ],
   "packs": [
     {
