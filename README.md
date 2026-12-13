@@ -3,7 +3,21 @@
 <p><a target="_blank" rel="noopener noreferrer" href="https://rtalsoriangames.com/downloadable-content/">https://rtalsoriangames.com/downloadable-content/</a></p>
 <p>&nbsp;</p>
 <h2>Requirements-</h2>
-<p>Just the Cyberpunk Red Core System. Everything else you need is contained in this module.</p>
+<ul>
+    <li>Foundry VTT v13</li>
+    <li>The Cyberpunk Red Core System, version 0.93.0 or newer</li>
+</ul>
+<p>Everything else you need is contained in this module.</p>
+<p>Looking for Foundry v11 or v12? Version 1.2.3 is the last release that targets them. Install it by pasting this manifest URL into Foundry's module installer: <code>https://github.com/Flatline42/cyberpunk-red-the-gunpath/releases/download/v1.2.3/module.json</code></p>
+<h2>Installation-</h2>
+<p>In Foundry's <strong>Add-on Modules</strong> tab, click <strong>Install Module</strong>, and paste this manifest URL into the box at the bottom:</p>
+<p><code>https://github.com/Flatline42/cyberpunk-red-the-gunpath/releases/latest/download/module.json</code></p>
+<h2>What's in the compendiums?</h2>
+<ul>
+    <li><strong>Gunpath Macros-</strong> the generators described below.</li>
+    <li><strong>Gunpath Rolltables-</strong> the tables the macros draw from. The macros call these directly, so don't edit or re-import them.</li>
+    <li><strong>Gunpath Items-</strong> weapon upgrade items for use with the generated guns: the Power, Smart and Tech Rebuilds, Silencer, Airhypo Bayonet and Grapple Gun Underbarrel.</li>
+</ul>
 <h2>What's it do?</h2>
 <p>The Gunpath is a gun generator. It can quickly produce a firearm, bow, or heavy weapon, weapon quality, attachments, and naming pattern suggestions. From there, you can quickly generate items in the game and populate your Cyberpunk Red or 2077 game with unique weapons.&nbsp;</p>
 <p>&nbsp;</p>
