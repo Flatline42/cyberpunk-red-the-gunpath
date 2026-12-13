@@ -16,9 +16,11 @@ git rev-parse -q --verify "refs/tags/$tag" >/dev/null && { echo "Tag $tag alread
 echo "Current version: $(jq -r .version module.json)  ->  $ver"
 if [ "${2:-}" != "--yes" ]; then read -rp "Commit, tag $tag and push? [y/N] " a; [ "$a" = y ] || exit 1; fi
 
-jq --arg v "$ver" '.version = $v' module.json > module.json.tmp && mv module.json.tmp module.json
-git add module.json
-git commit -m "Release $tag"
+if [ "$(jq -r .version module.json)" != "$ver" ]; then
+  jq --arg v "$ver" '.version = $v' module.json > module.json.tmp && mv module.json.tmp module.json
+  git add module.json
+  git commit -m "Release $tag"
+fi
 git tag -a "$tag" -m "Release $tag"
 git push origin main "$tag"
 echo "Pushed. Watch: gh run watch  |  gh release view $tag"
