@@ -1,0 +1,94 @@
+{
+  "name": "Mongoose Precision (Poor)",
+  "type": "weapon",
+  "img": "systems/cyberpunk-red-core/icons/compendium/weapons/GrenadeLauncher_poor.svg",
+  "system": {
+    "weaponType": "grenadeLauncher",
+    "weaponSkill": "Heavy Weapons",
+    "fireModes": {
+      "autoFire": 0,
+      "suppressiveFire": false
+    },
+    "damage": "6d6",
+    "rof": 1,
+    "dvTable": "DV Grenade Launcher",
+    "isRanged": true,
+    "unarmedAutomaticCalculation": true,
+    "attackmod": 0,
+    "description": {
+      "value": "<p>Kendachi brings you the Mongoose Precision- affordability in a grenade launcher! <br><br>The Mongoose Precision is an entry-level grenade launcher with custom optics designed to deliver precision munitions at prices any choom can afford!</p><p></p><p><em>The Mongoose Precision is a poor quality grenade launcher with a Sniping Scope upgrade optic on it. </em></p>"
+    },
+    "source": {
+      "book": "",
+      "page": 0
+    },
+    "favorite": false,
+    "revealed": true,
+    "usage": "toggled",
+    "equipped": "owned",
+    "usesType": "magazine",
+    "magazine": {
+      "value": 0,
+      "max": 2
+    },
+    "ammoVariety": [
+      "grenade"
+    ],
+    "concealable": {
+      "concealable": false,
+      "isConcealed": false
+    },
+    "brand": "Kendachi",
+    "price": {
+      "market": 200
+    },
+    "installedItems": {
+      "allowedTypes": [
+        "itemUpgrade",
+        "ammo"
+      ],
+      "allowed": true,
+      "list": [],
+      "usedSlots": 1,
+      "slots": 3
+    },
+    "handsReq": 2,
+    "quality": "poor",
+    "damageCrit": {
+      "threshold": 0,
+      "count": 2,
+      "bonus": 5
+    },
+    "critFailEffect": "jammed",
+    "canIgnoreArmor": false,
+    "ignoreArmorPercent": 0,
+    "ignoreBelowSP": 0,
+    "ignoredByBrowser": false,
+    "sources": []
+  },
+  "effects": [],
+  "folder": "YYc9u8e1EW9reWg3",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {},
+    "cyberpunk-red-core": {
+      "_migration": {
+        "previous": "24",
+        "current": 37
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719895032328,
+    "modifiedTime": 1772502948226,
+    "lastModifiedBy": null
+  },
+  "_id": "GH1NjgZhz2SlIoYh",
+  "sort": 300000,
+  "_key": "!items!GH1NjgZhz2SlIoYh"
+}

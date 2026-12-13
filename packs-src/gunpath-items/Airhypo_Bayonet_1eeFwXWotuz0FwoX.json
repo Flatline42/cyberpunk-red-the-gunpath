@@ -1,0 +1,122 @@
+{
+  "folder": "ApGgLSPG1tocegtk",
+  "name": "Airhypo Bayonet",
+  "type": "itemUpgrade",
+  "_id": "1eeFwXWotuz0FwoX",
+  "img": "modules/cyberpunk-red-the-gunpath/icons/hypodermic-test.svg",
+  "system": {
+    "weaponType": "lightMelee",
+    "weaponSkill": "Melee Weapon",
+    "fireModes": {
+      "autoFire": 0,
+      "suppressiveFire": false
+    },
+    "damage": "0d6",
+    "rof": 1,
+    "dvTable": "",
+    "isRanged": false,
+    "unarmedAutomaticCalculation": true,
+    "attackmod": 0,
+    "description": {
+      "value": "<p><em>An easy-to-use drug distribution platform mounted onto the end of a firearm. Instead of doing damage on a hit, the Airhypo Bayonet uses a quick burst of compressed air to force a liquid through the skin, delivering a dose of the loaded substance to the target. If the Melee Weapon Attack Check fails, the dose is not lost. The Airhypo’s reservoir can hold up to one dose of a single substance. Reloading the reservoir requires an Action.</em></p>"
+    },
+    "source": {
+      "book": "Toggle's Temple",
+      "page": 14
+    },
+    "favorite": false,
+    "isElectronic": false,
+    "providesHardening": false,
+    "revealed": true,
+    "usage": "toggled",
+    "concealable": {
+      "concealable": false,
+      "isConcealed": false
+    },
+    "brand": "",
+    "installLocation": "mall",
+    "size": 1,
+    "usesType": "magazine",
+    "magazine": {
+      "value": 0,
+      "max": 0
+    },
+    "ammoVariety": [],
+    "price": {
+      "market": 100
+    },
+    "installedItems": {
+      "allowedTypes": [
+        "itemUpgrade"
+      ],
+      "allowed": true,
+      "list": [],
+      "usedSlots": 0,
+      "slots": 3
+    },
+    "handsReq": 0,
+    "type": "weapon",
+    "modifiers": {
+      "secondaryWeapon": {
+        "configured": true
+      },
+      "damage": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "rof": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "attackmod": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "magazine": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      }
+    },
+    "canIgnoreArmor": true,
+    "ignoreArmorPercent": 50,
+    "damageCrit": {
+      "threshold": 0,
+      "count": 2,
+      "bonus": 5
+    },
+    "critFailEffect": "jammed",
+    "ignoreBelowSP": 0,
+    "ignoredByBrowser": false,
+    "sources": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "cyberpunk-red-core": {
+      "_migration": {
+        "previous": "24",
+        "current": 37
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1726112841745,
+    "modifiedTime": 1772502948226,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!1eeFwXWotuz0FwoX"
+}

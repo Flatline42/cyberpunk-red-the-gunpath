@@ -1,0 +1,543 @@
+{
+  "folder": "xOnQQV8yPtLWeVBJ",
+  "name": "Manufacturer - RAW",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>When an engineer and a marketer love money very much, they make a new gun! Who made this one?</p>",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        10
+      ],
+      "drawn": false,
+      "_id": "BLXppv7zjQyjj1Xt",
+      "text": "<p><strong>Who Made It?</strong></p>A local Tech",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.BLXppv7zjQyjj1Xt"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        11,
+        12
+      ],
+      "drawn": false,
+      "_id": "VpCuE6fcKhCyxOhO",
+      "text": "<p><strong>Who Made It?</strong></p>A nomad weponsmith",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.VpCuE6fcKhCyxOhO"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        13,
+        20
+      ],
+      "drawn": false,
+      "_id": "GgSUHZL9lJk0dH5a",
+      "text": "<p><strong>Who Made It?</strong></p>Arasaka",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.GgSUHZL9lJk0dH5a"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        21,
+        23
+      ],
+      "drawn": false,
+      "_id": "JRSRNrx2ygunyoid",
+      "text": "<p><strong>Who Made It?</strong></p>BudgetArms (Probably Poor Quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.JRSRNrx2ygunyoid"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        24,
+        25
+      ],
+      "drawn": false,
+      "_id": "0DDQl0ZpJ9qSWks1",
+      "text": "<p><strong>Who Made It?</strong></p>Centurion Essentials",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.0DDQl0ZpJ9qSWks1"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        26,
+        27
+      ],
+      "drawn": false,
+      "_id": "Lg50CUvZjaVkjhhe",
+      "text": "<p><strong>Who Made It?</strong></p>Chadran Arms",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.Lg50CUvZjaVkjhhe"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        28,
+        29
+      ],
+      "drawn": false,
+      "_id": "FpEBmiD4LWel9efH",
+      "text": "<p><strong>Who Made It?</strong></p>Constitutional Arms",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.FpEBmiD4LWel9efH"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        30,
+        31
+      ],
+      "drawn": false,
+      "_id": "5B3cxNuUuZnFiyrn",
+      "text": "<p><strong>Who Made It?</strong></p>Dai Lung (Probably Poor Quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.5B3cxNuUuZnFiyrn"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "_id": "b0wMHLvXERmvuLQF",
+      "text": "<p><strong>Who Made It?</strong></p>Eagletech (Probably a bow or crossbow)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.b0wMHLvXERmvuLQF"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "_id": "i6801257EyEvvqt9",
+      "text": "<p><strong>Who Made It?</strong></p>Everest VentureWare (Probably a bow, crossbow, or rifle)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.i6801257EyEvvqt9"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "_id": "TGUY4UeTpMSsOtsg",
+      "text": "<p><strong>Who Made It?</strong></p>Faisal's Customs",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.TGUY4UeTpMSsOtsg"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        35,
+        37
+      ],
+      "drawn": false,
+      "_id": "ENtARaGNOSPSBOb9",
+      "text": "<p><strong>Who Made It?</strong></p>Federated Arms",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.ENtARaGNOSPSBOb9"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "_id": "OYsS9tY5rbptBTAt",
+      "text": "<p><strong>Who Made It?</strong></p>Georgia Arms (Probably poor quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.OYsS9tY5rbptBTAt"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        39,
+        54
+      ],
+      "drawn": false,
+      "_id": "CFyLoIe9PFQfJpKX",
+      "text": "<p><strong>Who Made It?</strong></p>GunMart (Probably poor quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.CFyLoIe9PFQfJpKX"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        55,
+        55
+      ],
+      "drawn": false,
+      "_id": "sascwz4sWdxV7YP3",
+      "text": "<p><strong>Who Made It?</strong></p>IMI",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.sascwz4sWdxV7YP3"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        56,
+        56
+      ],
+      "drawn": false,
+      "_id": "vS1WORxGheFh9mYy",
+      "text": "<p><strong>Who Made It?</strong></p>Kendachi",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.vS1WORxGheFh9mYy"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        57,
+        58
+      ],
+      "drawn": false,
+      "_id": "otj5bIYSCsZXQtdL",
+      "text": "<p><strong>Who Made It?</strong></p>KTech",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.otj5bIYSCsZXQtdL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        59,
+        60
+      ],
+      "drawn": false,
+      "_id": "NplhsiAn3C1RGRAy",
+      "text": "<p><strong>Who Made It?</strong></p>Magnum Opus",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.NplhsiAn3C1RGRAy"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        61,
+        61
+      ],
+      "drawn": false,
+      "_id": "d6DMDz4kKksCHQY1",
+      "text": "<p><strong>Who Made It?</strong></p>Malorian Arms (Probably Excellent Quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.d6DMDz4kKksCHQY1"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        62,
+        62
+      ],
+      "drawn": false,
+      "_id": "IliQHMIkfWlQBALO",
+      "text": "<p><strong>Who Made It?</strong></p>MetaCorp",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.IliQHMIkfWlQBALO"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        63,
+        65
+      ],
+      "drawn": false,
+      "_id": "N4fKDAuxNtuiL7DG",
+      "text": "<p><strong>Who Made It?</strong></p>Midnight Arms",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.N4fKDAuxNtuiL7DG"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        66,
+        76
+      ],
+      "drawn": false,
+      "_id": "7NCQw0YVJufyjMtF",
+      "text": "<p><strong>Who Made It?</strong></p>Militech",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.7NCQw0YVJufyjMtF"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        77,
+        78
+      ],
+      "drawn": false,
+      "_id": "wGtcy4W8KDmeB81c",
+      "text": "<p><strong>Who Made It?</strong></p>Mustang Arms",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.wGtcy4W8KDmeB81c"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        79,
+        80
+      ],
+      "drawn": false,
+      "_id": "WpxXQMluMw7y6n9V",
+      "text": "<p><strong>Who Made It?</strong></p>Nova Arms",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.WpxXQMluMw7y6n9V"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        81,
+        82
+      ],
+      "drawn": false,
+      "_id": "Q97v4msNeMicqSPd",
+      "text": "<p><strong>Who Made It?</strong></p>Pursuit Security Inc.",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.Q97v4msNeMicqSPd"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        83,
+        85
+      ],
+      "drawn": false,
+      "_id": "BIwuJZFEDJSGZgih",
+      "text": "<p><strong>Who Made It?</strong></p>Rostović",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.BIwuJZFEDJSGZgih"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        86,
+        86
+      ],
+      "drawn": false,
+      "_id": "Yd3jD6cDiH467CLv",
+      "text": "<p><strong>Who Made It?</strong></p>Sanroo Firearms of Tokyo (Make it kawaii!)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.Yd3jD6cDiH467CLv"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        87,
+        87
+      ],
+      "drawn": false,
+      "_id": "FPoJG809THgkRUmu",
+      "text": "<p><strong>Who Made It?</strong></p>Segotari (Probably an Elflines Online tie-in)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.FPoJG809THgkRUmu"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        88,
+        89
+      ],
+      "drawn": false,
+      "_id": "F273noQ9L8tGTw4Z",
+      "text": "<p><strong>Who Made It?</strong></p>Sternmeyer (Rarely Poor Quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.F273noQ9L8tGTw4Z"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        90,
+        91
+      ],
+      "drawn": false,
+      "_id": "qId08EJmDsnxNwqK",
+      "text": "<p><strong>Who Made It?</strong></p>Stolbovoy",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.qId08EJmDsnxNwqK"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        92,
+        95
+      ],
+      "drawn": false,
+      "_id": "dk4eZn9cobmfGgRg",
+      "text": "<p><strong>Who Made It?</strong></p>Techtronika Russia",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.dk4eZn9cobmfGgRg"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        96,
+        97
+      ],
+      "drawn": false,
+      "_id": "rzSEDoSCJlo56tsD",
+      "text": "<p><strong>Who Made It?</strong></p>Towa Manufacturing",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.rzSEDoSCJlo56tsD"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        98,
+        98
+      ],
+      "drawn": false,
+      "_id": "vfARRsyDJpvxcrZE",
+      "text": "<p><strong>Who Made It?</strong></p>Tsunami Arms (Probably Excellent Quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.vfARRsyDJpvxcrZE"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        99,
+        100
+      ],
+      "drawn": false,
+      "_id": "h1Sk1m3IJ509hhMt",
+      "text": "<p><strong>Who Made It?</strong></p>UrbanTech (Rarely Excellent Quality)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/factory.svg",
+      "_key": "!tables.results!RGZ9n0Kh36Ov22R7.h1Sk1m3IJ509hhMt"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "RollTable.RGZ9n0Kh36Ov22R7"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719536450133,
+    "modifiedTime": 1720290054148,
+    "lastModifiedBy": null
+  },
+  "formula": "1d100",
+  "_id": "RGZ9n0Kh36Ov22R7",
+  "_key": "!tables!RGZ9n0Kh36Ov22R7"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "RAW Tables",
+  "sorting": "a",
+  "folder": null,
+  "type": "RollTable",
+  "_id": "UfRkLAplV6RU3jGB",
+  "sort": 100000,
+  "color": "#c33c32",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719892806606,
+    "modifiedTime": 1720290039444,
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!UfRkLAplV6RU3jGB",
+  "ownership": null
+}

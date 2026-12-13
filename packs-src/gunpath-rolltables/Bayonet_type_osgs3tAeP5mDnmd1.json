@@ -1,0 +1,60 @@
+{
+  "folder": "FHTgnajp1p6Tz0hf",
+  "name": "Bayonet type",
+  "_id": "osgs3tAeP5mDnmd1",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "_id": "y2mzeHsgHoOFRrya",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.xRA275R527XLwaBJ]{Bayonet}<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/bayonet.svg",
+      "_key": "!tables.results!osgs3tAeP5mDnmd1.y2mzeHsgHoOFRrya"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "chOgAEl6QEZUw2dn",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-the-gunpath.gunpath-items.Item.1eeFwXWotuz0FwoX]{Airhypo Bayonet}<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/hypodermic-test.svg",
+      "_key": "!tables.results!osgs3tAeP5mDnmd1.chOgAEl6QEZUw2dn"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719538293664,
+    "modifiedTime": 1726114426245,
+    "lastModifiedBy": null
+  },
+  "formula": "1d6",
+  "_key": "!tables!osgs3tAeP5mDnmd1"
+}

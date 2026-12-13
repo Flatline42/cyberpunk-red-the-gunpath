@@ -1,0 +1,94 @@
+{
+  "name": "INC-1899 (Excellent)",
+  "type": "weapon",
+  "img": "systems/cyberpunk-red-core/icons/compendium/weapons/veryHeavyPistol_excellent.svg",
+  "system": {
+    "weaponType": "vHeavyPistol",
+    "weaponSkill": "Handgun",
+    "fireModes": {
+      "autoFire": 0,
+      "suppressiveFire": false
+    },
+    "damage": "4d6",
+    "rof": 1,
+    "dvTable": "DV Pistol",
+    "isRanged": true,
+    "unarmedAutomaticCalculation": true,
+    "attackmod": 1,
+    "description": {
+      "value": "<p>Did you know that most gunfights occur at less than 10m in poorly lit conditions? IMI knows sooner or later you'll end up in such a predicament and has the perfect iron for your statistically certain firefight! IMI Weapons INC model 1899 is designed for close combat encounters. IMI's legendary manufacturing paired with a \"Dead-Eye\" night sight optic calibrated for crystal clear visibility at arm's length lets you feel reassured that you can drop the hammer exactly on your target in dark, cramped encounters. <br><br><em>The INC-1899 is an Excellent Quality Very Heavy Revolver (+1 to attack) paired with an infrared night scope optic. The INC-1899 can never have a magazine or drum upgrade applied to it due to it's nature as a revolver.</em></p>"
+    },
+    "source": {
+      "book": "Gunpath",
+      "page": 0
+    },
+    "favorite": false,
+    "revealed": true,
+    "usage": "toggled",
+    "equipped": "owned",
+    "usesType": "magazine",
+    "magazine": {
+      "value": 0,
+      "max": 6
+    },
+    "ammoVariety": [
+      "vHeavyPistol"
+    ],
+    "concealable": {
+      "concealable": false,
+      "isConcealed": false
+    },
+    "brand": "IMI",
+    "price": {
+      "market": 1000
+    },
+    "installedItems": {
+      "allowedTypes": [
+        "itemUpgrade",
+        "ammo"
+      ],
+      "allowed": true,
+      "list": [],
+      "usedSlots": 1,
+      "slots": 3
+    },
+    "handsReq": 1,
+    "quality": "poor",
+    "damageCrit": {
+      "threshold": 0,
+      "count": 2,
+      "bonus": 5
+    },
+    "critFailEffect": "jammed",
+    "canIgnoreArmor": false,
+    "ignoreArmorPercent": 0,
+    "ignoreBelowSP": 0,
+    "ignoredByBrowser": false,
+    "sources": []
+  },
+  "effects": [],
+  "folder": "YYc9u8e1EW9reWg3",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {},
+    "cyberpunk-red-core": {
+      "_migration": {
+        "previous": "24",
+        "current": 37
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719894078223,
+    "modifiedTime": 1772502948226,
+    "lastModifiedBy": null
+  },
+  "_id": "vSRLHwNZFNK9sNKl",
+  "sort": 200000,
+  "_key": "!items!vSRLHwNZFNK9sNKl"
+}

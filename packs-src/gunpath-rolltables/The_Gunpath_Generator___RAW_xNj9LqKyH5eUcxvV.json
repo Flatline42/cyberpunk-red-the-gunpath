@@ -1,0 +1,113 @@
+{
+  "folder": "UfRkLAplV6RU3jGB",
+  "name": "The Gunpath Generator - RAW",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Manufacturer - RAW",
+      "documentId": "RGZ9n0Kh36Ov22R7",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "AyVom96gr0DzkWQH",
+      "flags": {},
+      "_key": "!tables.results!xNj9LqKyH5eUcxvV.AyVom96gr0DzkWQH"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Type - RAW",
+      "documentId": "SPOZEa5JvsGWBfp6",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "ELhh1ggCKDyaaBz0",
+      "flags": {},
+      "_key": "!tables.results!xNj9LqKyH5eUcxvV.ELhh1ggCKDyaaBz0"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Quality - RAW",
+      "documentId": "NwKZOT9lyIYmH1IE",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "nwWcJyKNDbjVvPeG",
+      "flags": {},
+      "_key": "!tables.results!xNj9LqKyH5eUcxvV.nwWcJyKNDbjVvPeG"
+    },
+    {
+      "type": 0,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "h6HBKbEEtfd5o6Ro",
+      "text": "<p><strong>Marketing suggests a name like:</strong></p>",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!xNj9LqKyH5eUcxvV.h6HBKbEEtfd5o6Ro"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Name - RAW",
+      "documentId": "N7P2T6VoOxzBPN7X",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "fUATO03NYz0hBInA",
+      "flags": {},
+      "_key": "!tables.results!xNj9LqKyH5eUcxvV.fUATO03NYz0hBInA"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "RollTable.xNj9LqKyH5eUcxvV"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719539715166,
+    "modifiedTime": 1726114111581,
+    "lastModifiedBy": null
+  },
+  "formula": "1",
+  "_id": "xNj9LqKyH5eUcxvV",
+  "_key": "!tables!xNj9LqKyH5eUcxvV"
+}

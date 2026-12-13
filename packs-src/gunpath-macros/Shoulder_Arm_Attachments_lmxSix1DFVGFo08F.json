@@ -1,0 +1,26 @@
+{
+  "folder": "8aQqEstJVH4IPrSk",
+  "name": "Shoulder Arm Attachments",
+  "type": "script",
+  "author": "oi3LGOm5lOEAOK5E",
+  "img": "icons/svg/dice-target.svg",
+  "scope": "global",
+  "command": "let numAttachments = await new Roll(\"1d3\").evaluate();\n\nlet uuidShoulderarmAttachments = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.8oEfcpmotV4khgFR\";\n\nlet table = await fromUuid(uuid);\nawait table.drawMany(numAttachments.total);\ntable.resetResults()",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720315313553,
+    "modifiedTime": 1720317325274,
+    "lastModifiedBy": null
+  },
+  "_id": "lmxSix1DFVGFo08F",
+  "sort": 0,
+  "_key": "!macros!lmxSix1DFVGFo08F"
+}

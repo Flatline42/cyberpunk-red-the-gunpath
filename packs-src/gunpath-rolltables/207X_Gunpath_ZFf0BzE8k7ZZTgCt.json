@@ -1,0 +1,143 @@
+{
+  "folder": "xWL0MJfHLH1daxXG",
+  "name": "207X Gunpath",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "Y3Of72AAFzWqVGvx",
+      "text": "<p><span style=\"font-size:12px\">(<strong>Weapon price:</strong> If the attachment on the weapon does not increase the price category, consider adding some kind of drawback or tradeoff such as increased ammo usage, inability to add further mods, limit ammo types it can take, increase reload speed, etc…)</span></p><p><span style=\"font-size:12px\">(<strong>Quality</strong>: If the quality and manufacturer reputation don't match, consider moving the weapon quality one step closer to the reputation)</span></p><p> </p><h3><strong>The 207X Gunpath</strong></h3><p><i>So tell me about this gun, choom…</i></p>",
+      "documentId": null,
+      "flags": {},
+      "img": "icons/svg/d20-black.svg",
+      "_key": "!tables.results!ZFf0BzE8k7ZZTgCt.Y3Of72AAFzWqVGvx"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Manufacturer - 207X",
+      "documentId": "xioNzjwxAHgctNB3",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "9PeqtpL4xTYB3NGH",
+      "flags": {},
+      "_key": "!tables.results!ZFf0BzE8k7ZZTgCt.9PeqtpL4xTYB3NGH"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Type - 207X",
+      "documentId": "PGukPktifonDOoX0",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "qIojzoaWsrOwS2na",
+      "flags": {},
+      "_key": "!tables.results!ZFf0BzE8k7ZZTgCt.qIojzoaWsrOwS2na"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Quality - 207X",
+      "documentId": "gIzbC07BfPQZewE5",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "Ef1ivriPkiO1uql5",
+      "flags": {},
+      "_key": "!tables.results!ZFf0BzE8k7ZZTgCt.Ef1ivriPkiO1uql5"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Rebuild - 207X",
+      "documentId": "8UQSFEbdiEXz5iSV",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "DIEPEc3PhTjQEhEv",
+      "flags": {},
+      "_key": "!tables.results!ZFf0BzE8k7ZZTgCt.DIEPEc3PhTjQEhEv"
+    },
+    {
+      "type": 0,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "1dMC2zkVF1QxDqSt",
+      "text": "<p><strong>Marketing Suggests a Name Like:</strong></p>",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/talk.svg",
+      "_key": "!tables.results!ZFf0BzE8k7ZZTgCt.1dMC2zkVF1QxDqSt"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Name - 207X",
+      "documentId": "t5BOkNjbxBKLrOhM",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "hI9t34VZFm7AzvTO",
+      "flags": {},
+      "_key": "!tables.results!ZFf0BzE8k7ZZTgCt.hI9t34VZFm7AzvTO"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {}
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719539715166,
+    "modifiedTime": 1720290134158,
+    "lastModifiedBy": null
+  },
+  "formula": "1",
+  "_id": "ZFf0BzE8k7ZZTgCt",
+  "sort": 0,
+  "_key": "!tables!ZFf0BzE8k7ZZTgCt"
+}

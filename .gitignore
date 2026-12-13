@@ -3,4 +3,5 @@ todo.txt
 Attachments.js
 Attachments Formatted.js
 WorkingFolder/
-.gitignore
+tools/node_modules/
+v12-to-v13-module-migration-notes.md

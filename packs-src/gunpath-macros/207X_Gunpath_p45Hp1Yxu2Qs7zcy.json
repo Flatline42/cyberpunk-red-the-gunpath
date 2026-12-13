@@ -1,0 +1,26 @@
+{
+  "name": "207X Gunpath",
+  "type": "script",
+  "author": "oi3LGOm5lOEAOK5E",
+  "img": "modules/cyberpunk-red-the-gunpath/icons/laser-gun.svg",
+  "scope": "global",
+  "command": "const uuid = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.ZFf0BzE8k7ZZTgCt\";\n\nconst table = await fromUuid(uuid);\nawait table.draw()",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719887879146,
+    "modifiedTime": 1720289954530,
+    "lastModifiedBy": null
+  },
+  "_id": "p45Hp1Yxu2Qs7zcy",
+  "sort": 100000,
+  "_key": "!macros!p45Hp1Yxu2Qs7zcy"
+}

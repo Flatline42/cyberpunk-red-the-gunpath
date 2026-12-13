@@ -1,0 +1,122 @@
+{
+  "folder": "PaviCasx4WTo8BTC",
+  "name": "Tech Rebuild",
+  "type": "itemUpgrade",
+  "_id": "tuCUW0k1znbmyZkL",
+  "img": "modules/cyberpunk-red-the-gunpath/icons/lightning-arc.svg",
+  "system": {
+    "weaponType": "",
+    "weaponSkill": "",
+    "fireModes": {
+      "autoFire": 0,
+      "suppressiveFire": false
+    },
+    "damage": "1d6",
+    "rof": 1,
+    "dvTable": "",
+    "isRanged": false,
+    "unarmedAutomaticCalculation": true,
+    "attackmod": 0,
+    "description": {
+      "value": "<p>Tech Rebuild from CEMK Rulebook Page 31</p><ul><li><p>Requires 2 attachment slots</p></li><li><p>Optics can see body outlines through thin cover</p></li><li><p>Charging costs move action</p></li><li><p>Fires through thin cover & ignores half target's SP rounded up</p></li></ul>"
+    },
+    "source": {
+      "book": "CEMK Rules",
+      "page": 31
+    },
+    "favorite": false,
+    "isElectronic": true,
+    "providesHardening": false,
+    "revealed": true,
+    "usage": "toggled",
+    "concealable": {
+      "concealable": false,
+      "isConcealed": false
+    },
+    "brand": "",
+    "installLocation": "mall",
+    "size": 2,
+    "usesType": "magazine",
+    "magazine": {
+      "value": 0,
+      "max": 0
+    },
+    "ammoVariety": [],
+    "price": {
+      "market": 1000
+    },
+    "installedItems": {
+      "allowedTypes": [
+        "itemUpgrade"
+      ],
+      "allowed": false,
+      "list": [],
+      "usedSlots": 0,
+      "slots": 3
+    },
+    "handsReq": 0,
+    "type": "weapon",
+    "modifiers": {
+      "secondaryWeapon": {
+        "configured": false
+      },
+      "damage": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "rof": {
+        "type": "modifier",
+        "value": 0,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "attackmod": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "magazine": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      }
+    },
+    "canIgnoreArmor": true,
+    "ignoreArmorPercent": 50,
+    "damageCrit": {
+      "threshold": 0,
+      "count": 2,
+      "bonus": 5
+    },
+    "critFailEffect": "jammed",
+    "ignoreBelowSP": 0,
+    "ignoredByBrowser": false,
+    "sources": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "cyberpunk-red-core": {
+      "_migration": {
+        "previous": "24",
+        "current": 37
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720289665388,
+    "modifiedTime": 1772502948226,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!tuCUW0k1znbmyZkL"
+}

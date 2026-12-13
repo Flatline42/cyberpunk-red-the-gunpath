@@ -1,0 +1,20 @@
+{
+  "name": "The Gunpath",
+  "sorting": "a",
+  "folder": null,
+  "type": "RollTable",
+  "_id": "g3SmI9T2vU0o8Y2H",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719536438348,
+    "modifiedTime": 1719975142234,
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!g3SmI9T2vU0o8Y2H",
+  "ownership": null
+}

@@ -1,0 +1,236 @@
+{
+  "folder": "g3SmI9T2vU0o8Y2H",
+  "name": "Potential Drawbacks",
+  "_id": "rbilGZPpdvfFRvcT",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "CnDhVhOfLyatqedB",
+      "text": "<p><strong>Potential Drawback:</strong></p>Exotic Weapon (Cannot be modded, can only fire basic ammo)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.CnDhVhOfLyatqedB"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "eFzvVYcbFqgPfGzh",
+      "text": "<p><strong>Potential Drawback:</strong></p>Reduced Ammo Capacity (If applicable)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.eFzvVYcbFqgPfGzh"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "TqbzERyp8TND7BEb",
+      "text": "<p><strong>Potential Drawback:</strong></p>Increased Ammo Consumption per Single Attack",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.TqbzERyp8TND7BEb"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "BGA4QEILcd30A4Q3",
+      "text": "<p><strong>Potential Drawback:</strong></p>Unable to have magazine modded (Revolver?)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.BGA4QEILcd30A4Q3"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "iIasquyRHpzZQ3ag",
+      "text": "<p><strong>Potential Drawback:</strong></p>Unable to mod optics",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.iIasquyRHpzZQ3ag"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "yxxh7pJT8uUN2Wgu",
+      "text": "<p><strong>Potential Drawback:</strong></p>Must use custom-made ammo",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.yxxh7pJT8uUN2Wgu"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "CiDDFPzdcByXpiXC",
+      "text": "<p><strong>Potential Drawback:</strong></p>Unable to accept a silencer",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.CiDDFPzdcByXpiXC"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "_id": "cqEEmGUlVotKNllO",
+      "text": "<p><strong>Potential Drawback:</strong></p>One less upgrade slot than normal",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.cqEEmGUlVotKNllO"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "_id": "BOLl0LiumSgNKKvC",
+      "text": "<p><strong>Potential Drawback:</strong></p>Normally concealable gun can't be concealed",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.BOLl0LiumSgNKKvC"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "_id": "nFexuaPL7Kn633zO",
+      "text": "<p><strong>Potential Drawback:</strong></p>Bulky, one handed items are two handed, two handed items need Body 6 to fire effectively",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.nFexuaPL7Kn633zO"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "_id": "ylR9SWK5sj9YkSpy",
+      "text": "<p><strong>Potential Drawback:</strong></p>Unusually loud: +2 @UUID[Compendium.cyberpunk-red-core.internal_skills.Item.nPVwsGDzkjaGu6mZ]{Perception} to hear gunshot",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.ylR9SWK5sj9YkSpy"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "_id": "SG0qlv16xvg5xSyM",
+      "text": "<p><strong>Potential Drawback:</strong></p>Twee design is hard to take serious: -1 to facedowns",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.SG0qlv16xvg5xSyM"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "_id": "N8Wz3T0zLQQC4com",
+      "text": "<p><strong>Potential Drawback:</strong></p>Out of production: Scarce parts ensure repairs/maintenance as if one price category higher",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.N8Wz3T0zLQQC4com"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "_id": "AY5UCyybRwEyyHFf",
+      "text": "<p><strong>Potential Drawback:</strong></p>Poor Machining: On Poor quality weapons, jams take two actions to clear",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/broken-axe.svg",
+      "_key": "!tables.results!rbilGZPpdvfFRvcT.AY5UCyybRwEyyHFf"
+    }
+  ],
+  "replacement": false,
+  "displayRoll": false,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720334903645,
+    "modifiedTime": 1720336045701,
+    "lastModifiedBy": null
+  },
+  "formula": "1d14",
+  "_key": "!tables!rbilGZPpdvfFRvcT"
+}

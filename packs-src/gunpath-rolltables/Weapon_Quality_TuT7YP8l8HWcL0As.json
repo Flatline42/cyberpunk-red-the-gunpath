@@ -1,0 +1,75 @@
+{
+  "folder": "g3SmI9T2vU0o8Y2H",
+  "name": "Weapon Quality",
+  "_id": "TuT7YP8l8HWcL0As",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "_id": "HI5hHkPBvwRM2kLt",
+      "text": "<p><strong>Weapon Quality:</strong></p>Poor Quality (Decrease one cost category)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/trash-can.svg",
+      "_key": "!tables.results!TuT7YP8l8HWcL0As.HI5hHkPBvwRM2kLt"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        5
+      ],
+      "drawn": false,
+      "_id": "9F4fOQbi8QeM9xfQ",
+      "text": "<p><strong>Weapon Quality:</strong></p>Standard Quality",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/scales.svg",
+      "_key": "!tables.results!TuT7YP8l8HWcL0As.9F4fOQbi8QeM9xfQ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "hNsEbCXTJHFKdRrl",
+      "text": "<p><strong>Weapon Quality:</strong></p>Excellent Quality (Increase one cost category)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/upgrade.svg",
+      "_key": "!tables.results!TuT7YP8l8HWcL0As.hNsEbCXTJHFKdRrl"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537651255,
+    "modifiedTime": 1720317872545,
+    "lastModifiedBy": null
+  },
+  "formula": "1D6",
+  "_key": "!tables!TuT7YP8l8HWcL0As"
+}

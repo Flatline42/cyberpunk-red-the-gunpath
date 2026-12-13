@@ -1,0 +1,933 @@
+{
+  "folder": "VJqJDYjeyCpFQGUM",
+  "name": "Weapon Name - 207X",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        9
+      ],
+      "drawn": false,
+      "_id": "hhoXODdkzJrLWkbO",
+      "text": "| Letter(s) | - | Numbers |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.hhoXODdkzJrLWkbO"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        9
+      ],
+      "drawn": false,
+      "_id": "W9KUqPdgw3RfLUF0",
+      "text": "eg: CP-2020",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.W9KUqPdgw3RfLUF0"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        10,
+        15
+      ],
+      "drawn": false,
+      "_id": "mCbe3lwlqEMGteqF",
+      "text": "| Descriptor | | Numbers |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.mCbe3lwlqEMGteqF"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        10,
+        15
+      ],
+      "drawn": false,
+      "_id": "TaD3uo4hyf0qKuIL",
+      "text": "eg: Cyberpunk 2020",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.TaD3uo4hyf0qKuIL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        16,
+        21
+      ],
+      "drawn": false,
+      "_id": "CYqXUU2zaDvy8K8H",
+      "text": "| Model/Mark/Version | | Numbers |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.CYqXUU2zaDvy8K8H"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        16,
+        21
+      ],
+      "drawn": false,
+      "_id": "7ox4vD3UpBSoaSDe",
+      "text": "eg: Mark 2020",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.7ox4vD3UpBSoaSDe"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        22,
+        24
+      ],
+      "drawn": false,
+      "_id": "KeNMPlwZVtghA3hc",
+      "text": "| Deadly Animal Name |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.KeNMPlwZVtghA3hc"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        22,
+        24
+      ],
+      "drawn": false,
+      "_id": "cDheRRRSL7VzwfrN",
+      "text": "eg: Polar Bear",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.cDheRRRSL7VzwfrN"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        25,
+        27
+      ],
+      "drawn": false,
+      "_id": "vKKOiZrXa4P0v8Up",
+      "text": "| Descriptor | | Deadly Animal Name |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.vKKOiZrXa4P0v8Up"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        25,
+        27
+      ],
+      "drawn": false,
+      "_id": "Nayqz3TMHVPA8Vlw",
+      "text": "eg: Ballistic Polar Bear",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.Nayqz3TMHVPA8Vlw"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        28,
+        30
+      ],
+      "drawn": false,
+      "_id": "E8SYuxlJBGOboiTx",
+      "text": "| Deadly Animal Name | | Descriptor |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.E8SYuxlJBGOboiTx"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        28,
+        30
+      ],
+      "drawn": false,
+      "_id": "RZhZFx3MChmeNABz",
+      "text": "eg: Polar Bear Deluxe",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.RZhZFx3MChmeNABz"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        31,
+        33
+      ],
+      "drawn": false,
+      "_id": "klVyhGzqeWAFgjks",
+      "text": "| Noun | | Deadly Animal Name |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.klVyhGzqeWAFgjks"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        31,
+        33
+      ],
+      "drawn": false,
+      "_id": "agyjw0XP6cKh0FY2",
+      "text": "eg: Survival Polar Bear",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.agyjw0XP6cKh0FY2"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        34,
+        36
+      ],
+      "drawn": false,
+      "_id": "egkdMDSGA74MirDs",
+      "text": "| Deadly Animal Name | | Descriptor |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.egkdMDSGA74MirDs"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        34,
+        36
+      ],
+      "drawn": false,
+      "_id": "oinpKRRCv70dWMpE",
+      "text": "eg: Polar Bear Rocket",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.oinpKRRCv70dWMpE"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        37,
+        39
+      ],
+      "drawn": false,
+      "_id": "7V9PgSpz8KXvUgim",
+      "text": "| Mythological/Fictional Name |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.7V9PgSpz8KXvUgim"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        37,
+        39
+      ],
+      "drawn": false,
+      "_id": "YKCw6DcoUOPEFauG",
+      "text": "eg: Jabberwock",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.YKCw6DcoUOPEFauG"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        40,
+        42
+      ],
+      "drawn": false,
+      "_id": "yZLmUgrIZzc1MBB3",
+      "text": "| Descriptor | | Mythological/Fictional Name |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.yZLmUgrIZzc1MBB3"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        40,
+        42
+      ],
+      "drawn": false,
+      "_id": "JEwBb0ZiPDJ9qzOu",
+      "text": "eg: Vorpal Jabberwock",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.JEwBb0ZiPDJ9qzOu"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        43,
+        45
+      ],
+      "drawn": false,
+      "_id": "YSJ3dPHfYBusHbrl",
+      "text": "| Mythological/Fictional Name | | Descriptor|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.YSJ3dPHfYBusHbrl"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        43,
+        45
+      ],
+      "drawn": false,
+      "_id": "y4pHarp5dOqI1rxZ",
+      "text": "eg: Jabberwock Mimsy",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.y4pHarp5dOqI1rxZ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        46,
+        48
+      ],
+      "drawn": false,
+      "_id": "8B9jJBUYZh2LeXYc",
+      "text": "| Noun | | | Mythological/Fictional Name |",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.8B9jJBUYZh2LeXYc"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        46,
+        48
+      ],
+      "drawn": false,
+      "_id": "Hpadimg3PhQfSZOe",
+      "text": "eg: Wrath Jabberwock",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.Hpadimg3PhQfSZOe"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        49,
+        51
+      ],
+      "drawn": false,
+      "_id": "hddsyvT77sEMwIXR",
+      "text": "| Mythological/Fictional Name | | Noun|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.hddsyvT77sEMwIXR"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        49,
+        51
+      ],
+      "drawn": false,
+      "_id": "gMeSpELuSEpjcuJs",
+      "text": "eg: Jabberwock Decapitator",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.gMeSpELuSEpjcuJs"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        52,
+        54
+      ],
+      "drawn": false,
+      "_id": "JpyFfPDcNTmAwPjd",
+      "text": "| Descriptor | |Type of Person|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.JpyFfPDcNTmAwPjd"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        52,
+        54
+      ],
+      "drawn": false,
+      "_id": "XS1rVfpKAmxZsxYq",
+      "text": "eg: Weekend Warrior",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.XS1rVfpKAmxZsxYq"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        55,
+        57
+      ],
+      "drawn": false,
+      "_id": "NwgDitlR0M18nKdI",
+      "text": "|Type of Person| |Descriptor|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.NwgDitlR0M18nKdI"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        55,
+        57
+      ],
+      "drawn": false,
+      "_id": "uQi1vlKnT1ESgu4Q",
+      "text": "eg: Warrior Special",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.uQi1vlKnT1ESgu4Q"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        58,
+        60
+      ],
+      "drawn": false,
+      "_id": "1f32u8LFJeHB5NWF",
+      "text": "|Type of Person| |Type of Person|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.1f32u8LFJeHB5NWF"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        58,
+        60
+      ],
+      "drawn": false,
+      "_id": "wXJpYDqlknlf5355",
+      "text": "Corporate Warrior",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.wXJpYDqlknlf5355"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        61,
+        63
+      ],
+      "drawn": false,
+      "_id": "ecltcA4OoR68rPF8",
+      "text": "|Noun| |Noun|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.ecltcA4OoR68rPF8"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        61,
+        63
+      ],
+      "drawn": false,
+      "_id": "a6qW7FvqnIvYGUKo",
+      "text": "Urban Destroyer",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.a6qW7FvqnIvYGUKo"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        64,
+        66
+      ],
+      "drawn": false,
+      "_id": "16OxppcdIOts2Fog",
+      "text": "|Noun||Noun| (No space)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.16OxppcdIOts2Fog"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        64,
+        66
+      ],
+      "drawn": false,
+      "_id": "B9R42j9xcdELl5IB",
+      "text": "Urbandestroyer",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.B9R42j9xcdELl5IB"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        67,
+        69
+      ],
+      "drawn": false,
+      "_id": "HXvRYL4nkEAAE606",
+      "text": "|noun||noun| (No Space, Camelcase)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.HXvRYL4nkEAAE606"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        67,
+        69
+      ],
+      "drawn": false,
+      "_id": "yNEGlXJH14srVwbL",
+      "text": "UrbanDestroyer",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.yNEGlXJH14srVwbL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        70,
+        72
+      ],
+      "drawn": false,
+      "_id": "WX3M8MhY09YU6sjj",
+      "text": "|Descriptor| |Descriptive Noun|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.WX3M8MhY09YU6sjj"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        70,
+        72
+      ],
+      "drawn": false,
+      "_id": "qwY0bioobrSXwtxt",
+      "text": "Shredding Shotgun",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.qwY0bioobrSXwtxt"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        73,
+        75
+      ],
+      "drawn": false,
+      "_id": "TOtdnNSWRkN3wOjV",
+      "text": "|Descriptive Noun| |Descriptor|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.TOtdnNSWRkN3wOjV"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        73,
+        75
+      ],
+      "drawn": false,
+      "_id": "eSuVNOrDiO9cHNeE",
+      "text": "Shotgun Shredder",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.eSuVNOrDiO9cHNeE"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        76,
+        78
+      ],
+      "drawn": false,
+      "_id": "frs9QUT7utdwdUFG",
+      "text": "|Location|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.frs9QUT7utdwdUFG"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        76,
+        78
+      ],
+      "drawn": false,
+      "_id": "7lGk0AiErZcf0P9S",
+      "text": "Miami",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.7lGk0AiErZcf0P9S"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        79,
+        81
+      ],
+      "drawn": false,
+      "_id": "EATrvCndiUkUlL67",
+      "text": "|Location| |Descriptor|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.EATrvCndiUkUlL67"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        79,
+        81
+      ],
+      "drawn": false,
+      "_id": "IC82WWTP6FODd3Na",
+      "text": "Miamy Topdown",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.IC82WWTP6FODd3Na"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        82,
+        84
+      ],
+      "drawn": false,
+      "_id": "0IshfcFDD43DBkPD",
+      "text": "|Descriptor| |Location|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.0IshfcFDD43DBkPD"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        82,
+        84
+      ],
+      "drawn": false,
+      "_id": "zwxAajcxnj2cinhJ",
+      "text": "Bloody Miami",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.zwxAajcxnj2cinhJ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        85,
+        87
+      ],
+      "drawn": false,
+      "_id": "y7dwjs6t1QYFN7A0",
+      "text": "|Location| |Noun|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.y7dwjs6t1QYFN7A0"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        85,
+        87
+      ],
+      "drawn": false,
+      "_id": "4QOmvwi3QyJSbpdc",
+      "text": "Miami Rooster",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.4QOmvwi3QyJSbpdc"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        88,
+        90
+      ],
+      "drawn": false,
+      "_id": "ngAuwfukKMh11jGy",
+      "text": "|Noun| |Location|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.ngAuwfukKMh11jGy"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        88,
+        90
+      ],
+      "drawn": false,
+      "_id": "Vy8xgjp1Qa1dog3w",
+      "text": "Hotline Miami",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.Vy8xgjp1Qa1dog3w"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        91,
+        93
+      ],
+      "drawn": false,
+      "_id": "r44j00WSX1f3pzSk",
+      "text": "|Technobabble Word| |Number|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.r44j00WSX1f3pzSk"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        91,
+        93
+      ],
+      "drawn": false,
+      "_id": "c66WdSHzDpZjk4o1",
+      "text": "Autoslicer 2020",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.c66WdSHzDpZjk4o1"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        94,
+        96
+      ],
+      "drawn": false,
+      "_id": "mJ4QgscpLPoJ8gny",
+      "text": "|Technobabble Word| |Descriptor|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.mJ4QgscpLPoJ8gny"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        94,
+        96
+      ],
+      "drawn": false,
+      "_id": "6Td91vfDeTgvIsvq",
+      "text": "Autoslicer Modern",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.6Td91vfDeTgvIsvq"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        97,
+        99
+      ],
+      "drawn": false,
+      "_id": "2cqOGgXgLSpniDov",
+      "text": "|Technobabble Word| |Noun|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.2cqOGgXgLSpniDov"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        97,
+        99
+      ],
+      "drawn": false,
+      "_id": "rZMCUR4hDwCHKtCN",
+      "text": "Autoslicer Celebration",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.rZMCUR4hDwCHKtCN"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "_id": "NJvaV3ZM6hLvMhIg",
+      "text": "|Something Geeky|",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/ribbon-shield.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.NJvaV3ZM6hLvMhIg"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        100,
+        100
+      ],
+      "drawn": false,
+      "_id": "syWbQOkhd90L4mJ6",
+      "text": "+1 Very Heavy Pistol of Protection",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/uncertainty.svg",
+      "_key": "!tables.results!t5BOkNjbxBKLrOhM.syWbQOkhd90L4mJ6"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.S841s23KDMzFLsyY"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719539372270,
+    "modifiedTime": 1724641664147,
+    "lastModifiedBy": null
+  },
+  "formula": "1d100",
+  "sort": 200000,
+  "_id": "t5BOkNjbxBKLrOhM",
+  "_key": "!tables!t5BOkNjbxBKLrOhM"
+}

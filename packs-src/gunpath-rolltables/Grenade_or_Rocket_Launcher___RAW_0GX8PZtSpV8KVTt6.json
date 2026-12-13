@@ -1,0 +1,63 @@
+{
+  "folder": "B4LtfzHlvvOrJfSG",
+  "name": "Grenade or Rocket Launcher - RAW",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        4
+      ],
+      "drawn": false,
+      "_id": "tUV6Pxg5Jl62VPJL",
+      "text": "<p><strong>Type of Weapon:</strong></p>Grenade Launcher",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/GrenadeLauncher.svg",
+      "_key": "!tables.results!0GX8PZtSpV8KVTt6.tUV6Pxg5Jl62VPJL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "_id": "6mXYX1b059Def6ZI",
+      "text": "<p><strong>Type of Weapon:</strong></p>Rocket Launcher",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/RocketLauncher.svg",
+      "_key": "!tables.results!0GX8PZtSpV8KVTt6.6mXYX1b059Def6ZI"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "RollTable.0GX8PZtSpV8KVTt6"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537568545,
+    "modifiedTime": 1720290047859,
+    "lastModifiedBy": null
+  },
+  "formula": "1d6",
+  "_id": "0GX8PZtSpV8KVTt6",
+  "_key": "!tables!0GX8PZtSpV8KVTt6"
+}

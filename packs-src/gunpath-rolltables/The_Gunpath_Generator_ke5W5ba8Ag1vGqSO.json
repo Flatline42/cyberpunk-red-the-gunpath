@@ -1,0 +1,126 @@
+{
+  "folder": "g3SmI9T2vU0o8Y2H",
+  "name": "The Gunpath Generator",
+  "_id": "ke5W5ba8Ag1vGqSO",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "Y3Of72AAFzWqVGvx",
+      "text": "<p><span style=\"font-size:12px\">(<strong>Weapon price:</strong> If the attachment on the weapon does not increase the price category, consider adding some kind of drawback or tradeoff such as increased ammo usage, inability to add further mods, limit ammo types it can take, increase reload speed, etc…)</span></p><p><span style=\"font-size:12px\">(<strong>Quality</strong>: If the quality and manufacturer reputation don't match, consider moving the weapon quality one step closer to the reputation)</span></p><p> </p><h3><strong>The Gunpath</strong></h3><p><i>So tell me about this gun, choom…</i></p>",
+      "documentId": null,
+      "flags": {},
+      "img": "icons/svg/d20-black.svg",
+      "_key": "!tables.results!ke5W5ba8Ag1vGqSO.Y3Of72AAFzWqVGvx"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Manufacturer",
+      "documentId": "fdoRr4IZf48OQkYj",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "9PeqtpL4xTYB3NGH",
+      "flags": {},
+      "_key": "!tables.results!ke5W5ba8Ag1vGqSO.9PeqtpL4xTYB3NGH"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Type",
+      "documentId": "r4bqyVabIQuWSd2Z",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "qIojzoaWsrOwS2na",
+      "flags": {},
+      "_key": "!tables.results!ke5W5ba8Ag1vGqSO.qIojzoaWsrOwS2na"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Quality",
+      "documentId": "TuT7YP8l8HWcL0As",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "Ef1ivriPkiO1uql5",
+      "flags": {},
+      "_key": "!tables.results!ke5W5ba8Ag1vGqSO.Ef1ivriPkiO1uql5"
+    },
+    {
+      "type": 0,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "X6c8ktznTqKBKjMt",
+      "text": "<p><strong>Marketing Suggests a Name Like:</strong></p>",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/talk.svg",
+      "_key": "!tables.results!ke5W5ba8Ag1vGqSO.X6c8ktznTqKBKjMt"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "text": "Weapon Name",
+      "documentId": "S841s23KDMzFLsyY",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "q2H6G5Xm76GhAqXc",
+      "flags": {},
+      "_key": "!tables.results!ke5W5ba8Ag1vGqSO.q2H6G5Xm76GhAqXc"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719539715166,
+    "modifiedTime": 1724641950650,
+    "lastModifiedBy": null
+  },
+  "formula": "1",
+  "_key": "!tables!ke5W5ba8Ag1vGqSO"
+}

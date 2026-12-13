@@ -1,0 +1,21 @@
+{
+  "name": "Sample Gunpath Guns",
+  "sorting": "a",
+  "folder": null,
+  "type": "Item",
+  "_id": "YYc9u8e1EW9reWg3",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720289197219,
+    "modifiedTime": 1720289197219,
+    "lastModifiedBy": null
+  },
+  "description": "",
+  "_key": "!folders!YYc9u8e1EW9reWg3",
+  "ownership": null
+}

@@ -1,0 +1,24 @@
+{
+  "folder": "8aQqEstJVH4IPrSk",
+  "name": "Archery Attachments",
+  "type": "script",
+  "_id": "bbi1mDnbwo3hmyYF",
+  "author": "oi3LGOm5lOEAOK5E",
+  "img": "icons/svg/dice-target.svg",
+  "scope": "global",
+  "command": "const numAttachments = await new Roll(\"1d3\").evaluate();\n\nconst uuid = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.1Cg0y5OFS9lvPwtM\";\n\nconst table = await fromUuid(uuid);\nawait table.drawMany(numAttachments.total);\ntable.resetResults()",
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720315313553,
+    "modifiedTime": 1720315855121,
+    "lastModifiedBy": null
+  },
+  "_key": "!macros!bbi1mDnbwo3hmyYF"
+}

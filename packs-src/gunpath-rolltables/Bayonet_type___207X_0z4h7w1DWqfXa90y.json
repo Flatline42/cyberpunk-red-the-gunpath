@@ -1,0 +1,78 @@
+{
+  "folder": "oBCvX5fWT2fOlQTt",
+  "name": "Bayonet type - 207X",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "_id": "y2mzeHsgHoOFRrya",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.xRA275R527XLwaBJ]{Bayonet}",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/bayonet.svg",
+      "_key": "!tables.results!0z4h7w1DWqfXa90y.y2mzeHsgHoOFRrya"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "chOgAEl6QEZUw2dn",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-the-gunpath.gunpath-items.Item.1eeFwXWotuz0FwoX]{Airhypo Bayonet}",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/hypodermic-test.svg",
+      "_key": "!tables.results!0z4h7w1DWqfXa90y.chOgAEl6QEZUw2dn"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        6
+      ],
+      "drawn": false,
+      "_id": "dSg0FBscH64I4q0p",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!0z4h7w1DWqfXa90y.dSg0FBscH64I4q0p"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.osgs3tAeP5mDnmd1"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719538293664,
+    "modifiedTime": 1726114304230,
+    "lastModifiedBy": null
+  },
+  "formula": "1d6",
+  "sort": 100000,
+  "_id": "0z4h7w1DWqfXa90y",
+  "_key": "!tables!0z4h7w1DWqfXa90y"
+}

@@ -1,0 +1,101 @@
+{
+  "folder": "VJqJDYjeyCpFQGUM",
+  "name": "Rebuild - 207X",
+  "_id": "8UQSFEbdiEXz5iSV",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        2
+      ],
+      "drawn": false,
+      "_id": "HKFIChutACuXgsLH",
+      "text": "<p><strong>Rebuild:</strong></p><p>Standard Gun (No Rebuild)</p>",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/shrug.svg",
+      "_key": "!tables.results!8UQSFEbdiEXz5iSV.HKFIChutACuXgsLH"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "Q0K8hW6jXtXJcJWa",
+      "text": "<p><strong>Rebuild:</strong></p><p>Power Rebuild</p>",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/strong.svg",
+      "_key": "!tables.results!8UQSFEbdiEXz5iSV.Q0K8hW6jXtXJcJWa"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "5pts4DJ4DNBDQZ5n",
+      "text": "<p><strong>Rebuild:</strong></p><p>Smart Rebuild</p><p><span style=\"font-size:12px\">Cannot pair with Smartgun Attachment</span></p>",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/reticule.svg",
+      "_key": "!tables.results!8UQSFEbdiEXz5iSV.5pts4DJ4DNBDQZ5n"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "dhI5QuyEX8a0F7JZ",
+      "text": "<p><strong>Rebuild:</strong></p><p>Tech Rebuild</p>",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/pierced-body.svg",
+      "_key": "!tables.results!8UQSFEbdiEXz5iSV.dhI5QuyEX8a0F7JZ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        5
+      ],
+      "drawn": false,
+      "_id": "xl1qcF5U50DPrqP9",
+      "text": "+1000eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!8UQSFEbdiEXz5iSV.xl1qcF5U50DPrqP9"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720287952623,
+    "modifiedTime": 1720288596902,
+    "lastModifiedBy": null
+  },
+  "formula": "1d5",
+  "_key": "!tables!8UQSFEbdiEXz5iSV"
+}

@@ -1,0 +1,228 @@
+{
+  "folder": "sgkzusuPrpwsFA40",
+  "name": "Heavy Weapon Skill Attachment - 207X",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "V9A8e4tBeMfbPTQa",
+      "text": "<p><strong>Attachment:</strong></p>Drum Magazine for gun type",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/generic_drum_magazine.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.V9A8e4tBeMfbPTQa"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "8jiwVYbrK3eneimW",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 500eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.8jiwVYbrK3eneimW"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "1PCVWc3J1h4HTvuU",
+      "text": "<p><strong>Attachment:</strong></p>Extended Magazine for gun type",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/generic_extended_magazine.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.1PCVWc3J1h4HTvuU"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "X9U56q07NakJd0Gu",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.X9U56q07NakJd0Gu"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "fl8K5XTYw9RtMhFG",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.pEXcsIk1FYMNdbUc]{Infrared Nightvision Scope}",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/infrared_nightvision_scope.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.fl8K5XTYw9RtMhFG"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "Qga8fUrWkICPe5Bv",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 500eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.Qga8fUrWkICPe5Bv"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "HQnHMzCjQfuIxZR7",
+      "text": "<p><strong>Attachment:</strong></p>Silencer (If elegible, otherwise roll again or no attachment)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/gunshot.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.HQnHMzCjQfuIxZR7"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "cDyvpro6hzcYqbb8",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.cDyvpro6hzcYqbb8"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "rTUztxzoNmC3lZtd",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.BC8S1sdK0QGdyHNC]{Smartgun Link}",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/smartgun_link.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.rTUztxzoNmC3lZtd"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "EUx7SKP9J2WfKWBy",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 500eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.EUx7SKP9J2WfKWBy"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "qPfZqq0vMW9lPdgi",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.Ryex0KHeeDzPQwmN]{Sniping Scope}",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/sniping_scope.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.qPfZqq0vMW9lPdgi"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        7,
+        8
+      ],
+      "drawn": false,
+      "_id": "n0mbfHbwxQAlxzLx",
+      "text": "<p><strong>Attachment:</strong></p>None",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/shrug.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.n0mbfHbwxQAlxzLx"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "hPwK51os4BZV8VId",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!sgWVNKyOV72u5l0I.hPwK51os4BZV8VId"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.Luoje3Qwrp9pbc3Y"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719538721033,
+    "modifiedTime": 1720287743802,
+    "lastModifiedBy": null
+  },
+  "formula": "1d8",
+  "sort": 300000,
+  "_id": "sgWVNKyOV72u5l0I",
+  "_key": "!tables!sgWVNKyOV72u5l0I"
+}

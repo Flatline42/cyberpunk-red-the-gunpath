@@ -1,0 +1,122 @@
+{
+  "folder": "PaviCasx4WTo8BTC",
+  "name": "Power Rebuild",
+  "type": "itemUpgrade",
+  "_id": "1XcVxaspX5UO9zUn",
+  "img": "modules/cyberpunk-red-the-gunpath/icons/strong.svg",
+  "system": {
+    "weaponType": "",
+    "weaponSkill": "",
+    "fireModes": {
+      "autoFire": 0,
+      "suppressiveFire": false
+    },
+    "damage": "1d6",
+    "rof": 1,
+    "dvTable": "",
+    "isRanged": false,
+    "unarmedAutomaticCalculation": true,
+    "attackmod": 0,
+    "description": {
+      "value": "<p>Power Rebuild from CEMK Rulebook Page 30</p><ul><li><p>Requires 2 attachments</p></li><li><p>Increases bonus critical damage by 5</p></li><li><p>Can ricochet shots at -4</p></li></ul>"
+    },
+    "source": {
+      "book": "CEMK Rules",
+      "page": 30
+    },
+    "favorite": false,
+    "isElectronic": false,
+    "providesHardening": false,
+    "revealed": true,
+    "usage": "toggled",
+    "concealable": {
+      "concealable": false,
+      "isConcealed": false
+    },
+    "brand": "",
+    "installLocation": "mall",
+    "size": 2,
+    "usesType": "magazine",
+    "magazine": {
+      "value": 0,
+      "max": 0
+    },
+    "ammoVariety": [],
+    "price": {
+      "market": 1000
+    },
+    "installedItems": {
+      "allowedTypes": [
+        "itemUpgrade"
+      ],
+      "allowed": false,
+      "list": [],
+      "usedSlots": 0,
+      "slots": 3
+    },
+    "handsReq": 0,
+    "type": "weapon",
+    "modifiers": {
+      "secondaryWeapon": {
+        "configured": false
+      },
+      "damage": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "rof": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "attackmod": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      },
+      "magazine": {
+        "type": "modifier",
+        "value": null,
+        "isSituational": false,
+        "onByDefault": false
+      }
+    },
+    "canIgnoreArmor": true,
+    "ignoreArmorPercent": 50,
+    "damageCrit": {
+      "threshold": 0,
+      "count": 2,
+      "bonus": 5
+    },
+    "critFailEffect": "jammed",
+    "ignoreBelowSP": 0,
+    "ignoredByBrowser": false,
+    "sources": []
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "cyberpunk-red-core": {
+      "_migration": {
+        "previous": "24",
+        "current": 37
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720289230410,
+    "modifiedTime": 1772502948226,
+    "lastModifiedBy": null
+  },
+  "_key": "!items!1XcVxaspX5UO9zUn"
+}

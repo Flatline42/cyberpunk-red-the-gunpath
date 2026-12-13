@@ -1,0 +1,182 @@
+{
+  "folder": "g3SmI9T2vU0o8Y2H",
+  "name": "Weapon Type",
+  "_id": "r4bqyVabIQuWSd2Z",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "t13fVOWciQZZ3OPn",
+      "text": "<p><strong>Type of Weapon:</strong></p>Medium Pistol<p><strong>Base Cost:</strong></p>50eb (Costly)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/mediumPistol.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.t13fVOWciQZZ3OPn"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "UBflcRly6ojTLdun",
+      "text": "<p><strong>Type of Weapon:</strong></p>Heavy Pistol<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/heavyPistol.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.UBflcRly6ojTLdun"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "MfI89Uc01MjY9ApZ",
+      "text": "<p><strong>Type of Weapon:</strong></p>Very Heavy Pistol<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/veryHeavyPistol.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.MfI89Uc01MjY9ApZ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "OvzyFFmiQW5N3XS4",
+      "text": "<p><strong>Type of Weapon:</strong></p>SMG<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/SMG.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.OvzyFFmiQW5N3XS4"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "px0ljbK49ZHoaYJF",
+      "text": "<p><strong>Type of Weapon:</strong></p>Heavy SMG<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/heavySMG.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.px0ljbK49ZHoaYJF"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "IEdjorL97tPEzBQ0",
+      "text": "<p><strong>Type of Weapon:</strong></p>Shotgun<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/Shotgun.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.IEdjorL97tPEzBQ0"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "0gbjYu1drgZR5TsL",
+      "text": "<p><strong>Type of Weapon:</strong></p>Assault Rifle<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/AssaultRifle.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.0gbjYu1drgZR5TsL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "_id": "N5OdYypt3IwVHstg",
+      "text": "<p><strong>Type of Weapon:</strong></p>Sniper Rifle<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/SniperRifle.svg",
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.N5OdYypt3IwVHstg"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Crossbow or Bow",
+      "documentId": "aWMNjKzNhsfAvbBS",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "y6AC0kyQwTYH0cRL",
+      "flags": {},
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.y6AC0kyQwTYH0cRL"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Grenade or Rocket Launcher",
+      "documentId": "gTrJsBxbUbGccAug",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "pgx3jnZSeVM7w3HU",
+      "flags": {},
+      "_key": "!tables.results!r4bqyVabIQuWSd2Z.pgx3jnZSeVM7w3HU"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 600000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537264464,
+    "modifiedTime": 1720331005875,
+    "lastModifiedBy": null
+  },
+  "formula": "1d10",
+  "_key": "!tables!r4bqyVabIQuWSd2Z"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Toggle's Temple Gunpath (RAW)",
+  "type": "script",
+  "_id": "zrcyIEVNIu0e6LPT",
+  "author": "oi3LGOm5lOEAOK5E",
+  "img": "modules/cyberpunk-red-the-gunpath/icons/bolter-gun.svg",
+  "scope": "global",
+  "command": "// This is the RAW Gunpath\n\nconst uuid = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.xNj9LqKyH5eUcxvV\";\n\nconst table = await fromUuid(uuid);\nawait table.draw()",
+  "folder": null,
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720230722667,
+    "modifiedTime": 1720289912766,
+    "lastModifiedBy": null
+  },
+  "_key": "!macros!zrcyIEVNIu0e6LPT"
+}

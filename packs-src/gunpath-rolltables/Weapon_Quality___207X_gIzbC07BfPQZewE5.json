@@ -1,0 +1,78 @@
+{
+  "folder": "VJqJDYjeyCpFQGUM",
+  "name": "Weapon Quality - 207X",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>If weapon quality does not fit manufacturer, either select the suggested quality manually or go with standard quality (no cost adjustment)</p>",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        3
+      ],
+      "drawn": false,
+      "_id": "HI5hHkPBvwRM2kLt",
+      "text": "<p><strong>Weapon Quality:</strong></p>Poor Quality (Decrease one cost category)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/trash-can.svg",
+      "_key": "!tables.results!gIzbC07BfPQZewE5.HI5hHkPBvwRM2kLt"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        5
+      ],
+      "drawn": false,
+      "_id": "9F4fOQbi8QeM9xfQ",
+      "text": "<p><strong>Weapon Quality:</strong></p>Standard Quality",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/scales.svg",
+      "_key": "!tables.results!gIzbC07BfPQZewE5.9F4fOQbi8QeM9xfQ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "hNsEbCXTJHFKdRrl",
+      "text": "<p><strong>Weapon Quality:</strong></p>Excellent Quality (Increase one cost category)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/upgrade.svg",
+      "_key": "!tables.results!gIzbC07BfPQZewE5.hNsEbCXTJHFKdRrl"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.TuT7YP8l8HWcL0As"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537651255,
+    "modifiedTime": 1720287743802,
+    "lastModifiedBy": null
+  },
+  "formula": "1D6",
+  "sort": 300000,
+  "_id": "gIzbC07BfPQZewE5",
+  "_key": "!tables!gIzbC07BfPQZewE5"
+}

@@ -1,0 +1,26 @@
+{
+  "name": "The Gunpath",
+  "type": "script",
+  "author": "oi3LGOm5lOEAOK5E",
+  "img": "modules/cyberpunk-red-the-gunpath/icons/gun-rose.svg",
+  "scope": "global",
+  "command": "const uuid = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.ke5W5ba8Ag1vGqSO\";\n\nconst table = await fromUuid(uuid);\nawait table.draw()",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719887879146,
+    "modifiedTime": 1720289038624,
+    "lastModifiedBy": null
+  },
+  "_id": "F7mmOlIsqHkleS5S",
+  "sort": 200000,
+  "_key": "!macros!F7mmOlIsqHkleS5S"
+}

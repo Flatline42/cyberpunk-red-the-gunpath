@@ -1,0 +1,63 @@
+{
+  "folder": "oBCvX5fWT2fOlQTt",
+  "name": "Crossbow or Bow - 207X",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Odds or evens</p>",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "efWafqmSFeicmRHL",
+      "text": "<p><strong>Type of Weapon:</strong></p>Bow",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/Bow.svg",
+      "_key": "!tables.results!x62kVitus1vdzT2a.efWafqmSFeicmRHL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "KxO9B9Ohj3C0fOOA",
+      "text": "<p><strong>Type of Weapon:</strong></p>Crossbow",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/Crossbow.svg",
+      "_key": "!tables.results!x62kVitus1vdzT2a.KxO9B9Ohj3C0fOOA"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.aWMNjKzNhsfAvbBS"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537458324,
+    "modifiedTime": 1720287743802,
+    "lastModifiedBy": null
+  },
+  "formula": "1d2",
+  "sort": 200000,
+  "_id": "x62kVitus1vdzT2a",
+  "_key": "!tables!x62kVitus1vdzT2a"
+}

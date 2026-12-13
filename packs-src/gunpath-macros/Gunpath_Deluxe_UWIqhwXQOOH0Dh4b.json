@@ -1,0 +1,26 @@
+{
+  "name": "Gunpath Deluxe",
+  "type": "script",
+  "scope": "global",
+  "author": "oi3LGOm5lOEAOK5E",
+  "img": "modules/cyberpunk-red-the-gunpath/icons/gun-rose.svg",
+  "command": "//Gunpath Deluxe includes all houserules- Variable amounts of attachments & suggested drawbacks to the weapon.\n//For a less aggressively houseruled gunpath I suggest the Toggle's Temple Gunpath. \n\n// Script to initiate the gunpath with multiple attachments\n// Define constants/variables to feed to roll tables\n\nlet uuidManufacturer = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.fdoRr4IZf48OQkYj\"; \ntableManufacturer = await fromUuid(uuidManufacturer);\nlet uuidGunType = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.r4bqyVabIQuWSd2Z\"; \ntableGunType = await fromUuid(uuidGunType);\nlet uuidWeaponQuality = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.TuT7YP8l8HWcL0As\";\ntableWeaponQuality = await fromUuid(uuidWeaponQuality);\nlet uuidWeaponName = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.S841s23KDMzFLsyY\";\ntableWeaponName = await fromUuid(uuidWeaponName);\nlet uuidHandgunAttachments = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.A34NjWRvSbrBkJj3\";\ntableHandgun = await fromUuid(uuidHandgunAttachments);\nlet uuidShoulderarmAttachments = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.8oEfcpmotV4khgFR\";\ntableShoulder = await fromUuid(uuidShoulderarmAttachments);\nlet uuidArcheryAttachment = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.1Cg0y5OFS9lvPwtM\";\ntableArchery = await fromUuid(uuidArcheryAttachment);\nlet uuidHeavyAttachment = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.Luoje3Qwrp9pbc3Y\";\ntableHeavy = await fromUuid(uuidHeavyAttachment);\nlet uuidDrawbacks = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.rbilGZPpdvfFRvcT\";\ntableDrawbacks = await fromUuid(uuidDrawbacks);\n\nrollGunType = await new Roll('1d10').evaluate(); // Value that will determine gun type and the relevant attachment list\nattachRoll = await new Roll(\"1d4-1\").evaluate() //0-3 attachments on this gun\nnumAttachments = attachRoll.total\nconsole.log(numAttachments)\n\n//Generate the chat window\nChatMessage.create({ content: `<p><span style='font-size:12px;'>(<strong>Weapon price:</strong> If the attachment on the weapon does not increase the price category, consider adding some kind of drawback or tradeoff such as increased ammo usage, inability to add further mods, limit ammo types it can take, increase reload speed, etc…)</span></p><p><span style=\"font-size:12px;\">(<strong>Quality</strong>: If the quality and manufacturer reputation don't match, consider moving the weapon quality one step closer to the reputation)</span></p><p>&nbsp;</p><h3><strong>The Gunpath</strong></h3><p><i>So tell me about this gun, choom…</i></p><p>&nbsp;</p>`});\n\n//Initiate the gunpath commentary & manufacturer\nawait tableManufacturer.draw(); //I may not need the master Gunpath any more, especially if I format everything correctly\n\n//Initiate Weapon Type\nawait tableGunType.draw({ roll: new Roll(`${rollGunType.total}`) });;\n\n//Evaluate weapon quality\nawait tableWeaponQuality.draw();\n\n//Evaluate Gun Type roll to determine which attachment roll table to roll on\nif (rollGunType.total <= 5) {\n    console.log(\"handgun\")\n    await tableHandgun.drawMany(numAttachments);\n} else if (rollGunType.total >= 6 && rollGunType.total <= 8) {\n    console.log(\"Shoulder Arm\")\n    await tableShoulder.drawMany(numAttachments);  \n} else if (rollGunType.total == 9) {\n    console.log(\"Archery\")\n    await tableArchery.drawMany(numAttachments);\n} else {\n    console.log(\"Heavy Weapon\")\n    await tableHeavy.drawMany(numAttachments);\n};\n\n//Roll some drawbacks\nawait tableDrawbacks.drawMany(2);\n\n//Evaluate Weapon Name\nawait tableWeaponName.draw();\n\n//Reset the attachments tables\nawait tableHandgun.resetResults();\nawait tableShoulder.resetResults();\nawait tableArchery.resetResults();\nawait tableHeavy.resetResults()",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720335883133,
+    "modifiedTime": 1720336620546,
+    "lastModifiedBy": null
+  },
+  "_id": "UWIqhwXQOOH0Dh4b",
+  "sort": 0,
+  "_key": "!macros!UWIqhwXQOOH0Dh4b"
+}

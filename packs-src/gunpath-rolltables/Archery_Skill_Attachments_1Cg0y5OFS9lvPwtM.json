@@ -1,0 +1,90 @@
+{
+  "folder": "udJR9rpa4YCsmpay",
+  "name": "Archery Skill Attachments",
+  "_id": "1Cg0y5OFS9lvPwtM",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        3
+      ],
+      "drawn": false,
+      "_id": "LZ5X8ZqOIZ6ZFlM5",
+      "text": "<p><strong>Attachment:</strong></p><p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.pEXcsIk1FYMNdbUc]{Infrared Nightvision Scope}</p><p><strong>Attachment:</strong>+ 500eb</p>",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/infrared_nightvision_scope.svg",
+      "_key": "!tables.results!1Cg0y5OFS9lvPwtM.LZ5X8ZqOIZ6ZFlM5"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "6Qg68Hq8gX5hFTMH",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-the-gunpath.gunpath-items.Item.rrhOc0vGWgCAuBoB]{Grapple Gun Underbarrel}",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/gear/grapple_gun.svg",
+      "_key": "!tables.results!1Cg0y5OFS9lvPwtM.6Qg68Hq8gX5hFTMH"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "g61TkxJrImjki3xf",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.BC8S1sdK0QGdyHNC]{Smartgun Link}<p><strong>Attachment Cost:</strong></p>+ 500eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/smartgun_link.svg",
+      "_key": "!tables.results!1Cg0y5OFS9lvPwtM.g61TkxJrImjki3xf"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "_id": "f2CWjWkXOlOz2yw5",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.Ryex0KHeeDzPQwmN]{Sniping Scope}<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/sniping_scope.svg",
+      "_key": "!tables.results!1Cg0y5OFS9lvPwtM.f2CWjWkXOlOz2yw5"
+    }
+  ],
+  "replacement": false,
+  "displayRoll": false,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719539101651,
+    "modifiedTime": 1726114324220,
+    "lastModifiedBy": null
+  },
+  "formula": "1d6",
+  "_key": "!tables!1Cg0y5OFS9lvPwtM"
+}

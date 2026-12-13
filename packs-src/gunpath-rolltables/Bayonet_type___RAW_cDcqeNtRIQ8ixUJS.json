@@ -1,0 +1,78 @@
+{
+  "folder": "B4LtfzHlvvOrJfSG",
+  "name": "Bayonet type - RAW",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "_id": "y2mzeHsgHoOFRrya",
+      "text": "<p><strong>Attachment:</strong></p>Bayonet",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/bayonet.svg",
+      "_key": "!tables.results!cDcqeNtRIQ8ixUJS.y2mzeHsgHoOFRrya"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "chOgAEl6QEZUw2dn",
+      "text": "<p><strong>Attachment:</strong></p>Airhypo Bayonet",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/hypodermic-test.svg",
+      "_key": "!tables.results!cDcqeNtRIQ8ixUJS.chOgAEl6QEZUw2dn"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        6
+      ],
+      "drawn": false,
+      "_id": "dSg0FBscH64I4q0p",
+      "text": "<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!cDcqeNtRIQ8ixUJS.dSg0FBscH64I4q0p"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 100000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "RollTable.cDcqeNtRIQ8ixUJS"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719538293664,
+    "modifiedTime": 1720290043401,
+    "lastModifiedBy": null
+  },
+  "formula": "1d6",
+  "_id": "cDcqeNtRIQ8ixUJS",
+  "_key": "!tables!cDcqeNtRIQ8ixUJS"
+}

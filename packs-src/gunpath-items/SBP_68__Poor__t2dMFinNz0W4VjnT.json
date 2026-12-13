@@ -1,0 +1,94 @@
+{
+  "name": "SBP-68 (Poor)",
+  "type": "weapon",
+  "img": "systems/cyberpunk-red-core/icons/compendium/weapons/SMG_poor.svg",
+  "system": {
+    "weaponType": "smg",
+    "weaponSkill": "Handgun",
+    "fireModes": {
+      "autoFire": 3,
+      "suppressiveFire": true
+    },
+    "damage": "2d6",
+    "rof": 1,
+    "dvTable": "DV SMG",
+    "isRanged": true,
+    "unarmedAutomaticCalculation": true,
+    "attackmod": 0,
+    "description": {
+      "value": "<p>Sometimes subtlety is not called for. You need to put a lot of lead downrange, and you want the target to feel it.</p><p>Stolbovoy is proud to reintroduce the SBP-68 submachine gun for just such a situation! The SBP-68 was renowned at the time for bringing hard hitting saturating fire at a budget cost. It's been out of manufacture for a few years now, but Stolbovoy has reintroduced an updated version of the gun, using modern polymers to reduce weight by 17% and allowing even more ammunition to be stored in the gun!</p><p></p><p><em>The SBP-68 is a Poor Quality SMG with an extended magazine and a @UUID[Compendium.cyberpunk-red-the-gunpath.gunpath-items.Item.1XcVxaspX5UO9zUn]{Power Rebuild}. It has no additional upgrade slots available. The SBP-68 fires 3 round bursts in Single Shot mode. If there are less than 10 bullets left in the magazine during Autofire or Suppressive Fire, the bolt jams and requires an additional round to unjam in addition to reloading.</em></p>"
+    },
+    "source": {
+      "book": "207X Gunpath",
+      "page": 0
+    },
+    "favorite": false,
+    "revealed": true,
+    "usage": "toggled",
+    "equipped": "owned",
+    "usesType": "magazine",
+    "magazine": {
+      "value": 0,
+      "max": 30
+    },
+    "ammoVariety": [
+      "medPistol"
+    ],
+    "concealable": {
+      "concealable": true,
+      "isConcealed": false
+    },
+    "brand": "Stolbovoy",
+    "price": {
+      "market": 500
+    },
+    "installedItems": {
+      "allowedTypes": [
+        "itemUpgrade",
+        "ammo"
+      ],
+      "allowed": true,
+      "list": [],
+      "usedSlots": 3,
+      "slots": 3
+    },
+    "handsReq": 1,
+    "quality": "poor",
+    "damageCrit": {
+      "threshold": 0,
+      "count": 2,
+      "bonus": 5
+    },
+    "critFailEffect": "jammed",
+    "canIgnoreArmor": false,
+    "ignoreArmorPercent": 0,
+    "ignoreBelowSP": 0,
+    "ignoredByBrowser": false,
+    "sources": []
+  },
+  "effects": [],
+  "folder": "YYc9u8e1EW9reWg3",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {},
+    "cyberpunk-red-core": {
+      "_migration": {
+        "previous": "24",
+        "current": 37
+      }
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720290202020,
+    "modifiedTime": 1772502948226,
+    "lastModifiedBy": null
+  },
+  "_id": "t2dMFinNz0W4VjnT",
+  "sort": 100000,
+  "_key": "!items!t2dMFinNz0W4VjnT"
+}

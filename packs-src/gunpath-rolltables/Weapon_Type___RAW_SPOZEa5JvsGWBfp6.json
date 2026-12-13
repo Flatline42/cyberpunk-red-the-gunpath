@@ -1,0 +1,401 @@
+{
+  "folder": "xOnQQV8yPtLWeVBJ",
+  "name": "Weapon Type - RAW",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Are they packing light or going heavy?</p>",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "t13fVOWciQZZ3OPn",
+      "text": "<p><strong>Type of Weapon:</strong></p>Medium Pistol",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/mediumPistol.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.t13fVOWciQZZ3OPn"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "UBflcRly6ojTLdun",
+      "text": "<p><strong>Type of Weapon:</strong></p>Heavy Pistol",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/heavyPistol.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.UBflcRly6ojTLdun"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "MfI89Uc01MjY9ApZ",
+      "text": "<p><strong>Type of Weapon:</strong></p>Very Heavy Pistol",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/veryHeavyPistol.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.MfI89Uc01MjY9ApZ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "OvzyFFmiQW5N3XS4",
+      "text": "<p><strong>Type of Weapon:</strong></p>SMG",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/SMG.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.OvzyFFmiQW5N3XS4"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "px0ljbK49ZHoaYJF",
+      "text": "<p><strong>Type of Weapon:</strong></p>Heavy SMG",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/heavySMG.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.px0ljbK49ZHoaYJF"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "IEdjorL97tPEzBQ0",
+      "text": "<p><strong>Type of Weapon:</strong></p>Shotgun",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/Shotgun.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.IEdjorL97tPEzBQ0"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "0gbjYu1drgZR5TsL",
+      "text": "<p><strong>Type of Weapon:</strong></p>Assault Rifle",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/AssaultRifle.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.0gbjYu1drgZR5TsL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "_id": "N5OdYypt3IwVHstg",
+      "text": "<p><strong>Type of Weapon:</strong></p>Sniper Rifle",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/SniperRifle.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.N5OdYypt3IwVHstg"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "h09zq4EcvFi0ZqJJ",
+      "text": "<p><strong>Base Cost:</strong></p>50eb (Costly)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.h09zq4EcvFi0ZqJJ"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "wOz8jqpAFmiark4d",
+      "text": "<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.wOz8jqpAFmiark4d"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "MGaa4r8A4VYssAys",
+      "text": "<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.MGaa4r8A4VYssAys"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "DvGpNy7KdTAYZlvv",
+      "text": "<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.DvGpNy7KdTAYZlvv"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "2olKsNPoRTQvttS6",
+      "text": "<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.2olKsNPoRTQvttS6"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "Z8dBa2lLnVdXfKOq",
+      "text": "<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.Z8dBa2lLnVdXfKOq"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "TX4y6SwhzIyY9oBp",
+      "text": "<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.TX4y6SwhzIyY9oBp"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "_id": "M7gC9xUlHnfCWJc4",
+      "text": "<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.M7gC9xUlHnfCWJc4"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Crossbow or Bow - RAW",
+      "documentId": "Vm2y1su5MSbORTXg",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "y6AC0kyQwTYH0cRL",
+      "flags": {},
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.y6AC0kyQwTYH0cRL"
+    },
+    {
+      "type": 0,
+      "documentCollection": "RollTable",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "_id": "yoGsCawhDNpujFOH",
+      "text": "<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.yoGsCawhDNpujFOH"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Grenade or Rocket Launcher - RAW",
+      "documentId": "0GX8PZtSpV8KVTt6",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "pgx3jnZSeVM7w3HU",
+      "flags": {},
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.pgx3jnZSeVM7w3HU"
+    },
+    {
+      "type": 0,
+      "documentCollection": "RollTable",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "_id": "mHpHLXF3w5KjY12N",
+      "text": "<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/take-my-money.svg",
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.mHpHLXF3w5KjY12N"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        1,
+        5
+      ],
+      "drawn": false,
+      "text": "Handgun Skill Attachments - RAW",
+      "documentId": "ptLBG91v86z8LHeL",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "fao5g8FEtX0cOtQ7",
+      "flags": {},
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.fao5g8FEtX0cOtQ7"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        6,
+        8
+      ],
+      "drawn": false,
+      "text": "Shoulder Arms Skill Attachments - RAW",
+      "documentId": "BDC5oUlmDi3d2KtB",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "wlQ1jK14dpBRvKuz",
+      "flags": {},
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.wlQ1jK14dpBRvKuz"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "text": "Archery Skill Attachments - RAW",
+      "documentId": "9X5fNdWPxIaDChdL",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "llbAy7xovrMZ0VG8",
+      "flags": {},
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.llbAy7xovrMZ0VG8"
+    },
+    {
+      "type": 2,
+      "documentCollection": "cyberpunk-red-the-gunpath.gunpath-rolltables",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "text": "Heavy Weapon Skill Attachment - RAW",
+      "documentId": "uwGtOfzgxm8YHfHk",
+      "img": "icons/svg/d20-grey.svg",
+      "_id": "RFTmjub868rR9sBp",
+      "flags": {},
+      "_key": "!tables.results!SPOZEa5JvsGWBfp6.RFTmjub868rR9sBp"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    },
+    "core": {
+      "sourceId": "RollTable.SPOZEa5JvsGWBfp6"
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537264464,
+    "modifiedTime": 1720290061401,
+    "lastModifiedBy": null
+  },
+  "formula": "1D10",
+  "_id": "SPOZEa5JvsGWBfp6",
+  "_key": "!tables!SPOZEa5JvsGWBfp6"
+}

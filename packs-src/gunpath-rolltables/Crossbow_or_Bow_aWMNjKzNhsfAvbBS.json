@@ -1,0 +1,60 @@
+{
+  "folder": "FHTgnajp1p6Tz0hf",
+  "name": "Crossbow or Bow",
+  "_id": "aWMNjKzNhsfAvbBS",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "<p>Odds or evens</p>",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "efWafqmSFeicmRHL",
+      "text": "<p><strong>Type of Weapon:</strong></p>Bow<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/Bow.svg",
+      "_key": "!tables.results!aWMNjKzNhsfAvbBS.efWafqmSFeicmRHL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "KxO9B9Ohj3C0fOOA",
+      "text": "<p><strong>Type of Weapon:</strong></p>Crossbow<p><strong>Base Cost:</strong></p>100eb (Premium)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/Crossbow.svg",
+      "_key": "!tables.results!aWMNjKzNhsfAvbBS.KxO9B9Ohj3C0fOOA"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 500000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537458324,
+    "modifiedTime": 1720317975861,
+    "lastModifiedBy": null
+  },
+  "formula": "1d2",
+  "_key": "!tables!aWMNjKzNhsfAvbBS"
+}

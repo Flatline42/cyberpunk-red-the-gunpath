@@ -1,0 +1,120 @@
+{
+  "folder": "udJR9rpa4YCsmpay",
+  "name": "Handgun Skill Attachments",
+  "_id": "A34NjWRvSbrBkJj3",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "UYIpdBOGYHW1C3Y4",
+      "text": "<p><strong>Attachment:</strong></p>Drum Magazine for the gun type<p><strong>Attachment Cost:</strong></p>+ 500eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/generic_drum_magazine.svg",
+      "_key": "!tables.results!A34NjWRvSbrBkJj3.UYIpdBOGYHW1C3Y4"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "3Gj3Fe0PjpE01RDf",
+      "text": "<p><strong>Attachment:</strong></p>Extended Magazine for the gun type<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/generic_extended_magazine.svg",
+      "_key": "!tables.results!A34NjWRvSbrBkJj3.3Gj3Fe0PjpE01RDf"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "A66wxBd9SymIrtkw",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.pEXcsIk1FYMNdbUc]{Infrared Nightvision Scope}<p><strong>Attachment Cost:</strong></p>+ 500eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/infrared_nightvision_scope.svg",
+      "_key": "!tables.results!A34NjWRvSbrBkJj3.A66wxBd9SymIrtkw"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "WcmAB4RIlvI3HvD1",
+      "text": "<p><strong>Attachment:</strong></p>Silencer<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "modules/cyberpunk-red-the-gunpath/icons/gunshot.svg",
+      "_key": "!tables.results!A34NjWRvSbrBkJj3.WcmAB4RIlvI3HvD1"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "5YwPcoAPVRPSW5qU",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.BC8S1sdK0QGdyHNC]{Smartgun Link}<p><strong>Attachment Cost:</strong></p>+ 500eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/smartgun_link.svg",
+      "_key": "!tables.results!A34NjWRvSbrBkJj3.5YwPcoAPVRPSW5qU"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "6GsSm7IGQov3wgQR",
+      "text": "<p><strong>Attachment:</strong></p>@UUID[Compendium.cyberpunk-red-core.core_upgrades.Item.Ryex0KHeeDzPQwmN]{Sniping Scope}<p><strong>Attachment Cost:</strong></p>+ 100eb",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/upgrades/sniping_scope.svg",
+      "_key": "!tables.results!A34NjWRvSbrBkJj3.6GsSm7IGQov3wgQR"
+    }
+  ],
+  "replacement": false,
+  "displayRoll": false,
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537785184,
+    "modifiedTime": 1726113682153,
+    "lastModifiedBy": null
+  },
+  "formula": "1d6",
+  "_key": "!tables!A34NjWRvSbrBkJj3"
+}

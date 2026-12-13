@@ -1,0 +1,20 @@
+{
+  "name": "Skill Attachments",
+  "sorting": "a",
+  "folder": "UfRkLAplV6RU3jGB",
+  "type": "RollTable",
+  "_id": "LQ06A5WmrBocTo4K",
+  "sort": 0,
+  "color": "#c33c32",
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1720290013692,
+    "modifiedTime": 1720290013692,
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!LQ06A5WmrBocTo4K",
+  "ownership": null
+}

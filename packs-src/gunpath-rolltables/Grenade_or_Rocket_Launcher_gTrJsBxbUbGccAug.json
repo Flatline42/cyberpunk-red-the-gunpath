@@ -1,0 +1,60 @@
+{
+  "folder": "FHTgnajp1p6Tz0hf",
+  "name": "Grenade or Rocket Launcher",
+  "_id": "gTrJsBxbUbGccAug",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        1,
+        4
+      ],
+      "drawn": false,
+      "_id": "tUV6Pxg5Jl62VPJL",
+      "text": "<p><strong>Type of Weapon:</strong></p>Grenade Launcher<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/GrenadeLauncher.svg",
+      "_key": "!tables.results!gTrJsBxbUbGccAug.tUV6Pxg5Jl62VPJL"
+    },
+    {
+      "type": 0,
+      "weight": 1,
+      "range": [
+        5,
+        6
+      ],
+      "drawn": false,
+      "_id": "6mXYX1b059Def6ZI",
+      "text": "<p><strong>Type of Weapon:</strong></p>Rocket Launcher<p><strong>Base Cost:</strong></p>500eb (Expensive)",
+      "documentId": null,
+      "flags": {},
+      "img": "systems/cyberpunk-red-core/icons/compendium/weapons/RocketLauncher.svg",
+      "_key": "!tables.results!gTrJsBxbUbGccAug.6mXYX1b059Def6ZI"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 400000,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "better-rolltables": {
+      "table-type": null
+    }
+  },
+  "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "cyberpunk-red-core",
+    "systemVersion": "v0.93.1",
+    "createdTime": 1719537568545,
+    "modifiedTime": 1720317992937,
+    "lastModifiedBy": null
+  },
+  "formula": "1d6",
+  "_key": "!tables!gTrJsBxbUbGccAug"
+}
