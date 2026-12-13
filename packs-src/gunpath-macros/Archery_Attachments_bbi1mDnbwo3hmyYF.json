@@ -6,7 +6,7 @@
   "author": "oi3LGOm5lOEAOK5E",
   "img": "icons/svg/dice-target.svg",
   "scope": "global",
-  "command": "const numAttachments = await new Roll(\"1d3\").evaluate();\n\nconst uuid = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.1Cg0y5OFS9lvPwtM\";\n\nconst table = await fromUuid(uuid);\nawait table.drawMany(numAttachments.total);\ntable.resetResults()",
+  "command": "const numAttachments = await new Roll(\"1d3\").evaluate();\n\nconst uuid = \"Compendium.cyberpunk-red-the-gunpath.gunpath-rolltables.RollTable.1Cg0y5OFS9lvPwtM\";\n\nconst table = await fromUuid(uuid);\nawait table.drawMany(numAttachments.total);",
   "sort": 200000,
   "ownership": {
     "default": 0
